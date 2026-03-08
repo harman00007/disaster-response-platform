@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Admin Dashboard</title>
+</head>
+
+<body>
+
+<h1>Disaster Requests Dashboard</h1>
+
+<div id="data"></div>
+
+<script>
+
+let sos=JSON.parse(localStorage.getItem("SOS"));
+
+if(sos){
+
+document.getElementById("data").innerHTML=
+"Name: "+sos.name+"<br>"+
+"Location: "+sos.location+"<br>"+
+"Help Needed: "+sos.help;
+
+}else{
+
+document.getElementById("data").innerHTML="No SOS requests yet";
+
+}
+
+</script>
+
+<a href="index.html">Back</a>
+
+</body>
+
+</html>
